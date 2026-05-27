@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-cream-50: #fdfaf5;
+  --color-cream-100: #faf3e7;
+  --color-cream-200: #f5e8d0;
+  --color-cream-300: #edd9b5;
+  --color-cream-400: #e2c48e;
+  --color-warm-100: #f3ece3;
+  --color-warm-200: #e8d8c5;
+  --color-warm-500: #b8845a;
+  --color-warm-600: #a06b45;
+  --color-warm-700: #855539;
+  --color-charcoal-300: #b4b0aa;
+  --color-charcoal-400: #928d85;
+  --color-charcoal-500: #78736b;
+  --color-charcoal-600: #635e57;
+  --color-charcoal-700: #524e48;
+  --color-charcoal-800: #45413c;
+  --color-charcoal-900: #2c2a26;
+  --color-charcoal-950: #1a1815;
+  --color-olive-600: #6b7d4e;
+
+  /* Fonts */
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+
+  /* Shadows */
+  --shadow-card: 0 2px 20px rgba(0,0,0,0.07), 0 1px 4px rgba(0,0,0,0.04);
+  --shadow-card-hover: 0 8px 40px rgba(0,0,0,0.12), 0 2px 8px rgba(0,0,0,0.06);
+}
+
+:root {
+  --font-playfair: "Playfair Display", Georgia, serif;
+  --font-inter: "Inter", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background-color: #fdfaf5;
+  color: #2c2a26;
+  font-family: var(--font-inter);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-playfair);
+}
+
+.section-padding {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+@media (min-width: 768px) {
+  .section-padding {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+}
+
+.container-custom {
+  width: 100%;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .container-custom {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+.shadow-card {
+  box-shadow: 0 2px 20px rgba(0,0,0,0.07), 0 1px 4px rgba(0,0,0,0.04);
+}
+
+.shadow-card-hover {
+  box-shadow: 0 8px 40px rgba(0,0,0,0.12), 0 2px 8px rgba(0,0,0,0.06);
+}
+
+input, select, textarea {
+  font-family: inherit;
+}
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f5e8d0; }
+::-webkit-scrollbar-thumb { background: #b8844a; border-radius: 3px; }
+
+*:focus-visible {
+  outline: 2px solid #b8844a;
+  outline-offset: 2px;
+}
+
+/* Font imports - fallback for build without network */
